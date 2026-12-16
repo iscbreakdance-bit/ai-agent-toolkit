@@ -26,15 +26,22 @@ python -m unittest discover -s tests -v
 - Blender: dolly zoom calculator and synthetic animation script.
 - Optional MCP stdio server exposing pure planning and camera calculations.
 
-See [local integration examples](docs/local-integrations.md), [architecture](docs/architecture.md) and [changelog](CHANGELOG.md).
+## Documentation
 
-## Roadmap
-
-MCP control of Blender and ComfyUI, OpenCode examples, actual multi-agent execution and live integration tests are planned. No production-readiness claim is made.
+| Guide | Purpose |
+| --- | --- |
+| [Example use cases](docs/use-cases.md) | Reproducible synthetic demonstrations |
+| [Local integrations](docs/local-integrations.md) | Setup and experimental runtime limitations |
+| [Architecture](docs/architecture.md) | Component boundaries |
+| [Roadmap](docs/roadmap.md) | Proposed development and acceptance criteria |
+| [Maintainer checklist](docs/maintainer-checklist.md) | Repository and account security |
+| [Changelog](CHANGELOG.md) | Development history |
 
 ## Contributions and privacy
 
 See [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md) and the [public contribution policy](docs/publication-policy.md). Use generic examples and publish only material you have rights to share.
+
+A lightweight Git-index preflight is available via `python -m agent_toolkit.publication_check`. It is not a substitute for manual review or GitHub secret scanning.
 
 ## License
 
