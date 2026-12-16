@@ -1,0 +1,31 @@
+{
+  "tasks": [
+    {
+      "id": "brief"
+    },
+    {
+      "id": "shot-plan",
+      "depends_on": [
+        "brief"
+      ]
+    },
+    {
+      "id": "edit",
+      "depends_on": [
+        "shot-plan"
+      ]
+    },
+    {
+      "id": "quality-review",
+      "depends_on": [
+        "edit"
+      ]
+    },
+    {
+      "id": "export",
+      "depends_on": [
+        "quality-review"
+      ]
+    }
+  ]
+}

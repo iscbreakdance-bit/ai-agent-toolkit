@@ -1,2 +1,2 @@
-"""Local-first toolkit for discovering and exporting agent skills."""
-__version__ = '0.1.0'
+"""Local-first toolkit for discovering skills and planning workflows."""
+__version__ = '0.2.0'
