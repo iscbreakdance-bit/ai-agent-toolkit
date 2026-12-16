@@ -1,3 +1,7 @@
 # Security policy
 
-This early-stage toolkit loads local text instructions and validates declarative workflow dependencies. It does not execute tasks or instructions. Review all third-party skills as untrusted input. Do not include secrets, proprietary files, or personal data in examples or issue reports. Report suspected vulnerabilities privately using GitHub private vulnerability reporting if enabled; otherwise request a private contact channel in an issue without disclosing exploit details. No security audit or production-readiness guarantee is claimed.
+This early-stage toolkit does not execute skill instructions or workflow tasks. Treat third-party instructions as untrusted. Local HTTP clients use fixed loopback addresses and approved endpoints, without following redirects. A local model server may still access external services depending on its configuration; never send sensitive prompts unless that configuration has been verified.
+
+The optional MCP server exposes calculations only. The Blender example runs in a fresh background process and writes a new explicitly selected file. No security audit or production-readiness guarantee is claimed.
+
+Report suspected vulnerabilities privately using GitHub private vulnerability reporting if enabled, or request a private channel without disclosing exploit details. See [public contribution policy](docs/publication-policy.md).

@@ -1,12 +1,12 @@
 # AI Agent Toolkit
 
-Local-first, MIT-licensed toolkit for reusable AI agent instructions and declarative creative workflows. Built for independent creators and developers who want transparent, reproducible building blocks without requiring a hosted model.
+Local-first, MIT-licensed toolkit for reusable AI agent instructions, declarative creative workflows and experimental local integrations.
 
-**Status:** early development (0.2.0 snapshot). No adoption, download or external contributor metrics are claimed. Skills are instructions, not working integrations. The planner validates and orders tasks without executing them.
+**Status:** 0.3.0 development snapshot. No public adoption metrics are claimed. Skills are instructions; the planner returns task order without executing tasks. External application runtime checks are pending.
 
 ## Quick start
 
-Python 3.10+; no third-party dependencies. Clone this repository and run from its root:
+Python 3.10+; core has no third-party dependencies. From the repository root:
 
 ```sh
 python -m agent_toolkit list
@@ -17,19 +17,24 @@ python -m agent_toolkit.plan examples/creative-workflow.json
 python -m unittest discover -s tests -v
 ```
 
-## Available capabilities
+## Capabilities
 
-- Discover, validate, display and export local Markdown skills as JSON.
-- Plan declarative workflows with unique task IDs and explicit dependencies; reject unknown dependencies and cycles.
-- Six instruction-based skills: workflow planner, creative quality control, video editing, shot direction, video analysis and local AI diagnostics.
+- Discover, validate, display and export six Markdown skills as JSON.
+- Validate workflow dependencies and detect cycles.
+- Ollama: list models and generate text through loopback HTTP.
+- ComfyUI: read-only local service and queue diagnostics.
+- Blender: dolly zoom calculator and synthetic animation script.
+- Optional MCP stdio server exposing pure planning and camera calculations.
+
+See [local integration examples](docs/local-integrations.md), [architecture](docs/architecture.md) and [changelog](CHANGELOG.md).
 
 ## Roadmap
 
-Blender and ComfyUI MCP integrations, Ollama adapters, OpenCode examples, explicit tool permissions, and actual multi-agent execution are planned, not implemented. See [architecture](docs/architecture.md), [changelog](CHANGELOG.md) and [security guidance](SECURITY.md).
+MCP control of Blender and ComfyUI, OpenCode examples, actual multi-agent execution and live integration tests are planned. No production-readiness claim is made.
 
-## Contributing
+## Contributions and privacy
 
-Feedback, reproducible bug reports and focused pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). Only publish code and examples you have permission to share.
+See [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md) and the [public contribution policy](docs/publication-policy.md). Use generic examples and publish only material you have rights to share.
 
 ## License
 

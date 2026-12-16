@@ -1,3 +1,5 @@
 # Architecture
 
-The toolkit has two independent layers: a local Markdown skill registry and a JSON dependency planner. The registry discovers and validates metadata, while the planner produces a deterministic dependency-respecting task order. Neither layer invokes a model, external service or tool. Future adapters must define explicit permissions, timeouts, error handling, and integration tests before they are considered supported. A workflow plan is not a record of completed work.
+The core has a Markdown skill registry, JSON dependency planner and dependency-free camera calculator. It does not execute workflow tasks. The experimental local HTTP adapter uses fixed loopback ports and allowlisted endpoints. The synthetic Blender script consumes camera keyframes. An optional MCP stdio server exposes two pure calculations, without external application control.
+
+External applications have independent configuration and permissions. Unit tests use synthetic data and mocks; live application and MCP client tests are pending. See [local integrations](local-integrations.md) and [publication policy](publication-policy.md).
