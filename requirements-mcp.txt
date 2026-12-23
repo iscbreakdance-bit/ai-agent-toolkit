@@ -1,2 +1,2 @@
 # Optional MCP v1 SDK; core has no external dependencies.
-mcp>=1.9,<2
+mcp>=2.4.0,<3
