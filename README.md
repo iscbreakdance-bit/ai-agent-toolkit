@@ -2,7 +2,7 @@
 
 Local-first, MIT-licensed toolkit for reusable AI agent instructions, declarative creative workflows and experimental local integrations.
 
-**Status:** 0.3.0 development snapshot. No public adoption metrics are claimed. Skills are instructions; the planner returns task order without executing tasks. External application runtime checks are pending.
+**Status:** 0.3.1 development snapshot. No public adoption metrics are claimed. Skills are instructions; the planner returns task order without executing tasks. External application runtime checks are pending.
 
 ## Quick start
 
@@ -19,7 +19,7 @@ python -m unittest discover -s tests -v
 
 ## Capabilities
 
-- Discover, validate, display and export six Markdown skills as JSON.
+- Discover, validate, display and export seven Markdown skills as JSON.
 - Validate workflow dependencies and detect cycles.
 - Ollama: list models and generate text through loopback HTTP.
 - ComfyUI: read-only local service and queue diagnostics.

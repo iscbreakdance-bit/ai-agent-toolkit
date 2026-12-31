@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.1 — development snapshot
+
+- Added the geodata city modelling skill (instruction-based).
+
 ## 0.3.0 — development snapshot
 
 - Added loopback Ollama and read-only ComfyUI clients and mocked tests.
